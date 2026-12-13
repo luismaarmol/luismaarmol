@@ -1,23 +1,28 @@
 # Hola, soy Luis Mármol 👋
 
-Estudiante del doble grado en **ADE y Datos y Analítica de Negocio** en la Universidad Loyola Andalucía (Córdoba).
-Me mueve la inteligencia artificial y todo lo que permite hacer: combino negocio, datos e IA para construir soluciones reales, desde productos y apps hasta la automatización de procesos y herramientas para las finanzas y la banca de inversión que ayuden a tomar mejores decisiones.
+Convierto problemas de negocio en apps y webs que se usan de verdad · **ADE + Data & Business Analytics**
 
-## Qué estoy haciendo
+## Cómo trabajo
+Construyo con **Claude y Claude Code (Anthropic)**: la IA escribe el código y yo decido qué hay que construir, diseño cómo funciona, lo pruebo con uso real y lo publico.
 
-- Construyendo apps con desarrollo asistido por IA, usando **Claude** y **Claude Code**.
-- Formándome en **agentes de IA y automatización** para llevarlos a procesos de negocio y finanzas.
+## Formándome en
+- Inteligencia artificial aplicada a negocio
+- Agentes de IA
+- Automatización de procesos
 
 ## Proyectos
 
 | Proyecto | Qué es |
-| --- | --- |
-| [**Finanzas**](https://luismaarmol.github.io/finanzas-app/) | App de finanzas personales para el móvil: ingresos y gastos por cuenta, análisis con gráficos y funcionamiento como app instalable. |
-| [**Tienda · Caja**](https://luismaarmol.github.io/tienda-caja/) | Caja diaria para una tienda de alimentación: ventas en efectivo y tarjeta, objetivo mensual, gastos fijos e informes. |
-| [**Cuaderno**](https://luismaarmol.github.io/cuaderno-apuntes/) | Cuaderno de apuntes tipo Notion: editor por bloques, fórmulas, diagramas, enlaces entre páginas y exportación a PDF. |
+|---|---|
+| **[Tienda · Caja](https://luismaarmol.github.io/tienda-caja/)** | Caja diaria para tiendas de alimentación: ventas en efectivo y tarjeta, objetivo mensual, gastos fijos e informes. En uso diario en las tiendas de Vidda Premium Foods SL. |
+| **[Web de Raquel Carmona](https://raquelcarmonafotografia.com)** | Web de una fotógrafa gastronómica: diseño y desarrollo, publicada en diciembre de 2026 (repositorio privado). |
+| **[Finanzas](https://luismaarmol.github.io/finanzas-app/)** | App de finanzas personales para el móvil: ingresos y gastos por cuenta, gráficos y uso como app instalable. |
+| **[Cuaderno](https://luismaarmol.github.io/cuaderno-apuntes/)** | Cuaderno de apuntes tipo Notion: editor por bloques, fórmulas, diagramas y exportación a PDF. |
+
+Las demos usan datos ficticios.
 
 ## Herramientas
+- **IA:** Claude · Claude Code (Anthropic)
+- **Publicación:** GitHub Pages · IONOS
 
-- **IA:** Claude · Claude Code
-- **Desarrollo:** JavaScript · HTML · CSS · Python · Git y GitHub
-- **Datos y negocio:** Excel · Power BI
+📫 [LinkedIn](https://linkedin.com/in/luismarmolcarmona) · luismaarmol@gmail.com
